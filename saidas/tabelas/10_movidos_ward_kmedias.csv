@@ -1,0 +1,36 @@
+﻿Alimento,Grupo TACO,no Ward,no k-médias
+"Lasanha, massa fresca, cozida",Cereais e derivados,Secos e energéticos,Aquosos e pouco energéticos
+"Batata, inglesa, frita","Verduras, hortaliças e derivados",Aquosos e pouco energéticos,Secos e energéticos
+"Caruru, cru","Verduras, hortaliças e derivados",Secos e energéticos,Proteicos de origem animal
+"Nhoque, batata, cozido","Verduras, hortaliças e derivados",Secos e energéticos,Aquosos e pouco energéticos
+"Ameixa, calda, enlatada",Frutas e derivados,Secos e energéticos,Aquosos e pouco energéticos
+"Ameixa, em calda, enlatada, drenada",Frutas e derivados,Secos e energéticos,Aquosos e pouco energéticos
+"Figo, enlatado, em calda",Frutas e derivados,Secos e energéticos,Aquosos e pouco energéticos
+"Macaúba, crua",Frutas e derivados,Aquosos e pouco energéticos,Secos e energéticos
+"Tucumã, cru",Frutas e derivados,Aquosos e pouco energéticos,Secos e energéticos
+"Abadejo, filé, congelado, cru",Pescados e frutos do mar,Proteicos de origem animal,Aquosos e pouco energéticos
+"Cação, posta, crua",Pescados e frutos do mar,Proteicos de origem animal,Aquosos e pouco energéticos
+"Camarão, Rio Grande, grande, cru",Pescados e frutos do mar,Proteicos de origem animal,Aquosos e pouco energéticos
+"Merluza, filé, cru",Pescados e frutos do mar,Proteicos de origem animal,Aquosos e pouco energéticos
+"Pescada, branca, crua",Pescados e frutos do mar,Proteicos de origem animal,Aquosos e pouco energéticos
+"Pescada, filé, cru",Pescados e frutos do mar,Proteicos de origem animal,Aquosos e pouco energéticos
+"Pescada, filé, molho escabeche",Pescados e frutos do mar,Proteicos de origem animal,Aquosos e pouco energéticos
+"Tucunaré, filé, congelado, cru",Pescados e frutos do mar,Proteicos de origem animal,Aquosos e pouco energéticos
+"Quibe, cru",Carnes e derivados,Proteicos de origem animal,Aquosos e pouco energéticos
+"Toucinho, frito",Carnes e derivados,Secos e energéticos,Proteicos de origem animal
+"Leite, de vaca, desnatado, pó",Leite e derivados,Proteicos de origem animal,"Secos, ricos em fibra e minerais"
+"Leite, de vaca, integral, pó",Leite e derivados,Proteicos de origem animal,"Secos, ricos em fibra e minerais"
+"Queijo, ricota",Leite e derivados,Proteicos de origem animal,Aquosos e pouco energéticos
+"Ovo, de galinha, clara, cozida, 10 minutos",Ovos e derivados,Proteicos de origem animal,Aquosos e pouco energéticos
+Quindim,Produtos açucarados,Proteicos de origem animal,Secos e energéticos
+Shoyu,Miscelâneas,Proteicos de origem animal,Aquosos e pouco energéticos
+Acarajé,Alimentos preparados,Aquosos e pouco energéticos,Secos e energéticos
+Camarão à baiana,Alimentos preparados,Proteicos de origem animal,Aquosos e pouco energéticos
+Feijão tropeiro mineiro,Alimentos preparados,Aquosos e pouco energéticos,Proteicos de origem animal
+"Frango, com açafrão",Alimentos preparados,Proteicos de origem animal,Aquosos e pouco energéticos
+"Salpicão, de frango",Alimentos preparados,Proteicos de origem animal,Aquosos e pouco energéticos
+Virado à paulista,Alimentos preparados,Aquosos e pouco energéticos,Proteicos de origem animal
+"Amendoim, torrado, salgado",Leguminosas e derivados,"Secos, ricos em fibra e minerais",Secos e energéticos
+"Coco, cru",Nozes e sementes,Aquosos e pouco energéticos,Secos e energéticos
+"Pinhão, cozido",Nozes e sementes,Aquosos e pouco energéticos,Secos e energéticos
+"Noz, crua",Nozes e sementes,"Secos, ricos em fibra e minerais",Secos e energéticos

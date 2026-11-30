@@ -1,0 +1,46 @@
+﻿Alimento,Grupo TACO,no k-médias,no k-medoides
+"Farinha, de centeio, integral",Cereais e derivados,Secos e energéticos,"Secos, ricos em fibra e minerais"
+"Batata, inglesa, frita","Verduras, hortaliças e derivados",Secos e energéticos,Aquosos e pouco energéticos
+"Caruru, cru","Verduras, hortaliças e derivados",Proteicos de origem animal,Aquosos e pouco energéticos
+"Pão, de queijo, cru","Verduras, hortaliças e derivados",Secos e energéticos,Aquosos e pouco energéticos
+"Macaúba, crua",Frutas e derivados,Secos e energéticos,Aquosos e pouco energéticos
+"Mamão, doce em calda, drenado",Frutas e derivados,Secos e energéticos,Aquosos e pouco energéticos
+"Mamão verde, doce em calda, drenado",Frutas e derivados,Secos e energéticos,Aquosos e pouco energéticos
+"Tucumã, cru",Frutas e derivados,Secos e energéticos,Aquosos e pouco energéticos
+"Azeite, de dendê",Gorduras e óleos,Secos e energéticos,Aquosos e pouco energéticos
+"Azeite, de oliva, extra virgem",Gorduras e óleos,Secos e energéticos,Aquosos e pouco energéticos
+"Manteiga, com sal",Gorduras e óleos,Secos e energéticos,Aquosos e pouco energéticos
+"Manteiga, sem sal",Gorduras e óleos,Secos e energéticos,Aquosos e pouco energéticos
+"Margarina, com óleo hidrogenado, com sal (65% de lipídeos)",Gorduras e óleos,Secos e energéticos,Aquosos e pouco energéticos
+"Margarina, com óleo hidrogenado, sem sal (80% de lipídeos)",Gorduras e óleos,Secos e energéticos,Aquosos e pouco energéticos
+"Margarina, com óleo interesterificado, com sal (65% de lipídeos)",Gorduras e óleos,Secos e energéticos,Aquosos e pouco energéticos
+"Margarina, com óleo interesterificado, sem sal (65% de lipídeos)",Gorduras e óleos,Secos e energéticos,Aquosos e pouco energéticos
+"Óleo, de babaçu",Gorduras e óleos,Secos e energéticos,Aquosos e pouco energéticos
+"Óleo, de canola",Gorduras e óleos,Secos e energéticos,Aquosos e pouco energéticos
+"Óleo, de girassol",Gorduras e óleos,Secos e energéticos,Aquosos e pouco energéticos
+"Óleo, de milho",Gorduras e óleos,Secos e energéticos,Aquosos e pouco energéticos
+"Óleo, de pequi",Gorduras e óleos,Secos e energéticos,Aquosos e pouco energéticos
+"Óleo, de soja",Gorduras e óleos,Secos e energéticos,Aquosos e pouco energéticos
+"Cação, posta, crua",Pescados e frutos do mar,Aquosos e pouco energéticos,Proteicos de origem animal
+"Camarão, Rio Grande, grande, cru",Pescados e frutos do mar,Aquosos e pouco energéticos,Proteicos de origem animal
+"Merluza, filé, cru",Pescados e frutos do mar,Aquosos e pouco energéticos,Proteicos de origem animal
+"Pescada, branca, crua",Pescados e frutos do mar,Aquosos e pouco energéticos,Proteicos de origem animal
+"Pescada, filé, cru",Pescados e frutos do mar,Aquosos e pouco energéticos,Proteicos de origem animal
+"Pescada, filé, molho escabeche",Pescados e frutos do mar,Aquosos e pouco energéticos,Proteicos de origem animal
+"Tucunaré, filé, congelado, cru",Pescados e frutos do mar,Aquosos e pouco energéticos,Proteicos de origem animal
+"Caldo de galinha, tablete",Carnes e derivados,Secos e energéticos,Aquosos e pouco energéticos
+"Quibe, cru",Carnes e derivados,Aquosos e pouco energéticos,Proteicos de origem animal
+"Toucinho, cru",Carnes e derivados,Secos e energéticos,Proteicos de origem animal
+"Leite, de vaca, integral, pó",Leite e derivados,"Secos, ricos em fibra e minerais",Proteicos de origem animal
+"Queijo, ricota",Leite e derivados,Aquosos e pouco energéticos,Proteicos de origem animal
+"Doce, de abóbora, cremoso",Produtos açucarados,Secos e energéticos,Aquosos e pouco energéticos
+Acarajé,Alimentos preparados,Secos e energéticos,Proteicos de origem animal
+Arroz carreteiro,Alimentos preparados,Aquosos e pouco energéticos,Proteicos de origem animal
+Camarão à baiana,Alimentos preparados,Aquosos e pouco energéticos,Proteicos de origem animal
+"Frango, com açafrão",Alimentos preparados,Aquosos e pouco energéticos,Proteicos de origem animal
+Maniçoba,Alimentos preparados,Aquosos e pouco energéticos,Proteicos de origem animal
+"Salpicão, de frango",Alimentos preparados,Aquosos e pouco energéticos,Proteicos de origem animal
+Vatapá,Alimentos preparados,Aquosos e pouco energéticos,Proteicos de origem animal
+"Amendoim, torrado, salgado",Leguminosas e derivados,Secos e energéticos,Proteicos de origem animal
+"Coco, cru",Nozes e sementes,Secos e energéticos,Aquosos e pouco energéticos
+"Noz, crua",Nozes e sementes,Secos e energéticos,"Secos, ricos em fibra e minerais"
