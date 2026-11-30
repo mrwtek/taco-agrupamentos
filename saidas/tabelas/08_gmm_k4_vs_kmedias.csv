@@ -1,0 +1,5 @@
+﻿estrutura,tamanhos,ARI com o k-médias,"incertas (máx τ < 0,8)","muito seguras (máx τ > 0,95)"
+Esférica,201 · 145 · 133 · 94,0.59,13,540
+Diagonal,186 · 161 · 160 · 66,0.49,5,558
+Comum,423 · 103 · 24 · 23,0.38,4,565
+Livre,206 · 173 · 170 · 24,0.57,1,571

@@ -1,0 +1,16 @@
+# Livro da disciplina e material extraído dele (direitos autorais: não redistribuir)
+*.pdf
+referencias/cap09_agrupamentos.txt
+referencias/cap09_paginas/
+
+# Arquivos temporários do Excel/Office (planilha aberta)
+~$*
+
+# Python e Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+
+# Configuração local do assistente
+.claude/

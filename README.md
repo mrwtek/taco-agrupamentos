@@ -1,0 +1,131 @@
+# Análise de agrupamentos da Tabela TACO
+
+Trabalho de análise multivariada: agrupar 573 alimentos da Tabela Brasileira de Composição de Alimentos (TACO) pela composição nutricional e verificar se os grupos encontrados coincidem com a classificação da própria tabela.
+
+> **Status (30/11/2026): em andamento.** A análise está feita até a etapa 8 de 13 (ver [Andamento](#andamento)). Os slides ainda não foram produzidos.
+
+## A pergunta
+
+Enunciado do professor (aba `Instructions` da planilha):
+
+> Aplicar Análise de Agrupamentos para encontrar grupos de alimentos com composição nutricional parecida. Pense criticamente sobre quais variáveis devem entrar na análise e em que escala, decida quantos grupos reter e descreva cada grupo. Os grupos encontrados coincidem com a classificação da própria tabela (`Grupo`)?
+
+## Referência teórica
+
+Toda a análise segue o **Capítulo 9 — Análise de agrupamentos (p. 148–176)** do livro-texto da disciplina, *Métodos Estatísticos Multivariados*. Termos, fórmulas e interpretações são os do livro, com a página citada. Os Exemplos 9.6 (estados americanos) e 9.7 (pinguins) são o modelo de condução. O que não está no livro é sinalizado como tal no notebook. O livro **não** é redistribuído neste repositório.
+
+Termos e fórmulas usados, com página: [glossario.md](glossario.md).
+
+## Dados
+
+| Item | Valor |
+|---|---|
+| Fonte | TACO, 4ª ed. revisada e ampliada, NEPA/Unicamp (2011), segundo a aba `Instructions` |
+| Arquivo | `Projeto_Alimentos.xlsx` (abas `Data` e `Instructions`), fornecido pelo professor |
+| Observações | 573 dos 597 alimentos da TACO, valores por 100 g da parte comestível |
+| Variáveis | 15 quantitativas (umidade, energia, proteína, lipídios, colesterol, carboidrato, fibra, cinzas, cálcio, magnésio, fósforo, ferro, sódio, potássio, zinco) |
+| Rótulo externo | `Grupo` da TACO, 15 categorias (de 5 a 114 alimentos); não entra no cálculo dos grupos |
+| Faltantes | nenhum; traços e valores "não se aplica" foram codificados como 0 pelo professor |
+
+Diagnóstico completo: [mapeamento_dados.md](mapeamento_dados.md).
+
+## Principais decisões
+
+Cada decisão, com a justificativa e a página do livro, está em [decisoes.md](decisoes.md).
+
+| # | Decisão | Por quê (resumo) | Livro |
+|---|---|---|---|
+| D06 | Padronizar as variáveis, $D^{-1}(x-\bar x)$ | Na escala original, o Sódio responde por 93,1% da SQT | p. 33, 149; Fig. 9.7 |
+| D07 | 13 variáveis no agrupamento; Energia e Cinzas só descrevem os grupos | Energia ≈ 4·P + 9·L + 4·C (r = 0,998); Cinzas × Sódio (r = 0,96); retirá-las muda pouco a partição (ARI 0,80–0,85) | p. 164 |
+| D09 | Distância euclidiana; Ward para ler o dendrograma; k-médias partindo dos centroides de Ward; k-medoides (Manhattan) como conferência | Comparação de 27 combinações distância × método: as ligações simples, média e centroide deixam ≥ 95% dos alimentos num só grupo; Mahalanobis encolhe a separação | p. 152–165, 174; Ex. 9.6 |
+| D10 | K = 4 como partição principal; K = 8 como nível de detalhe | Saltos do Ward, cotovelo do R², máximo local do Calinski-Harabasz e estabilidade por reamostragem (ARI 0,98) | p. 163–164, 176 |
+| D11 | Manter todas as formas de preparo; usá-las só para descrever os grupos | 22 de 93 alimentos mudam de grupo conforme o preparo (cru × cozido × frito) | p. 164 |
+| P07 (proposta) | Não usar a mistura gaussiana na partição final | BIC sem mínimo até K = 10; componentes degeneradas pelos zeros codificados | p. 161, 163 |
+
+## Resultados até agora
+
+Partição principal: **k-médias com K = 4** sobre as 13 variáveis padronizadas. R² = 43,9%; silhueta média = 0,36, o que indica estrutura fraca: os grupos são fatias de um contínuo (p. 163, 169).
+
+| Grupo (nome provisório) | Alimentos | Perfil |
+|---|---:|---|
+| Aquosos | 257 | muita água e pouco de cada nutriente: frutas, hortaliças, preparações cozidas |
+| Ricos em proteína | 168 | proteína, colesterol, fósforo e zinco altos: carnes, frango, peixes, ovos |
+| Secos ricos em carboidrato | 125 | carboidrato alto e pouca água: farinhas, pães, biscoitos, salgados |
+| Secos ricos em fibra e minerais | 23 | fibra, magnésio, potássio e fósforo muito altos: leguminosas cruas, nozes, sementes, alimentos em pó |
+
+- No plano dos dois primeiros componentes principais (49,1% da variância), os grupos ocupam regiões diferentes, mas encostam uns nos outros ([figura](saidas/figuras/07_mapa_grupos_cp.png) · [versão interativa](saidas/figuras/07_mapa_grupos_interativo.html)).
+- A forma de preparo muda o grupo do alimento: o feijão cru está entre os secos e o cozido entre os aquosos. A TACO classifica pela origem; os grupos encontrados refletem a composição por 100 g.
+- A comparação formal com o `Grupo` da TACO (tabela cruzada e ARI) é a etapa 12, ainda por fazer.
+
+## Andamento
+
+| Etapa | Seção do notebook | Situação |
+|---|---|---|
+| 1. Mapeamento dos dados | 1 | concluída |
+| 2. Escala e variáveis | 2 | concluída |
+| 3. Valores extremos | 3 | concluída |
+| 4. Todas as distâncias × métodos | 4 | concluída |
+| 5. Número de grupos | 5 | concluída |
+| 6. Forma de preparo | 6 | concluída |
+| 7. Mapa nos dois primeiros componentes principais | 7 | concluída |
+| 8. Misturas gaussianas | 8 | concluída; proposta P07 aguardando aprovação |
+| 9. Tabela de perfis (médias e medianas) e nomes definitivos | — | a fazer |
+| 10. Conferência de robustez (k-medoides) | — | a fazer |
+| 11. K = 8 como nível de detalhe | — | a fazer |
+| 12. Comparação com o `Grupo` da TACO | — | a fazer |
+| 13. Conclusões | — | a fazer |
+| Slides (25 previstos) | `slides/` | a fazer |
+
+Roteiro completo da análise e dos slides: [roteiro.md](roteiro.md). Situação do dia: [estado.md](estado.md).
+
+## Estrutura do repositório
+
+```
+analise_agrupamentos.ipynb      análise completa: código, tabelas, figuras e leitura dos resultados (fonte oficial)
+Projeto_Alimentos.xlsx          base original do professor (não alterar)
+dados/Projeto_Alimentos.xlsx    cópia de trabalho lida pelo notebook
+saidas/tabelas/                 tabelas geradas pelo notebook (prefixo = etapa: 01_, 02_, ...)
+saidas/figuras/                 figuras geradas pelo notebook
+decisoes.md                     decisões tomadas e propostas pendentes, com página do livro
+roteiro.md                      roteiro da análise e da apresentação
+estado.md                       onde estamos e próximos passos
+mapeamento_dados.md             diagnóstico do banco de dados
+glossario.md                    termos e fórmulas do Cap. 9, com página
+scripts/                        versão anterior em .py das etapas 1–4 (substituída pelo notebook)
+slides/                         apresentação final (em construção)
+CLAUDE.md                       instruções de trabalho para o assistente de IA usado no projeto
+requirements.txt                bibliotecas Python
+```
+
+Ficam fora do controle de versão (ver `.gitignore`): o PDF do livro e o texto e as imagens extraídos dele em `referencias/`.
+
+## Como reproduzir
+
+Requer Python 3.12. No PowerShell, a partir da raiz do repositório:
+
+```powershell
+python -m pip install -r requirements.txt
+```
+
+```powershell
+python -m nbconvert --to notebook --execute --inplace analise_agrupamentos.ipynb
+```
+
+O segundo comando executa o notebook de cima a baixo (cerca de 1 minuto e meio) e regrava as tabelas e figuras em `saidas/`. As sementes aleatórias são fixas, então os resultados se repetem. Para ler e rodar célula a célula, abra o notebook no VS Code ou no Jupyter.
+
+Se o Excel estiver com `Projeto_Alimentos.xlsx` aberto, o Python pode não conseguir ler o arquivo da raiz; por isso o notebook lê a cópia em `dados/`.
+
+## Relação com o trabalho do grupo
+
+Outro integrante do grupo fez uma análise do mesmo banco em [juli4n03/taco-analise-agrupamentos](https://github.com/juli4n03/taco-analise-agrupamentos). As duas análises fizeram escolhas diferentes; segundo o README daquele repositório:
+
+| Ponto | Este repositório | Repositório do grupo |
+|---|---|---|
+| Variáveis no agrupamento | 13 (sem Energia e Cinzas) | 12 (sem Energia, Cinzas e Umidade) |
+| Escala | padronização (Z) | log(1 + x) seguido de padronização |
+| Método | Ward → k-médias | Ward → k-médias |
+| Número de grupos | K = 4 (K = 8 como detalhe) | K = 5 |
+| Mistura gaussiana | aplicada; BIC sem mínimo, não usada na partição | BIC com mínimo em K = 5 |
+| Apresentação | slides a produzir | Beamer (33 slides) |
+
+A transformação logarítmica não está no Cap. 9; por isso, aqui, ela não foi usada (regra de seguir o livro). As diferenças de escala e de variáveis explicam boa parte das diferenças nos resultados e podem ser discutidas na apresentação final do grupo.

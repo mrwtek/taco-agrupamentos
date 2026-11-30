@@ -1,0 +1,12 @@
+pandas
+numpy
+openpyxl
+scipy
+scikit-learn
+matplotlib
+plotly
+nbformat
+nbconvert
+ipykernel
+# só para extrair o texto e as páginas do livro em referencias/ (não é usado pelo notebook)
+pymupdf

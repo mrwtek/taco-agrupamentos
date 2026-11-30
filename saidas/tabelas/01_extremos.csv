@@ -1,0 +1,46 @@
+﻿variável,alimento,grupo TACO,valor
+Umidade,"Chá, erva-doce, infusão 5%",Bebidas (alcoólicas e não alcoólicas),99.6
+Umidade,"Chá, preto, infusão 5%",Bebidas (alcoólicas e não alcoólicas),99.4
+Umidade,"Chá, mate, infusão 5%",Bebidas (alcoólicas e não alcoólicas),99.3
+Energia_kcal,"Azeite, de dendê",Gorduras e óleos,884.0
+Energia_kcal,"Azeite, de oliva, extra virgem",Gorduras e óleos,884.0
+Energia_kcal,"Óleo, de babaçu",Gorduras e óleos,884.0
+Proteina,"Pintado, assado",Pescados e frutos do mar,36.5
+Proteina,"Carne, bovina, charque, cozido",Carnes e derivados,36.4
+Proteina,"Soja, farinha",Leguminosas e derivados,36.0
+Lipidios,"Azeite, de dendê",Gorduras e óleos,100.0
+Lipidios,"Azeite, de oliva, extra virgem",Gorduras e óleos,100.0
+Lipidios,"Óleo, de babaçu",Gorduras e óleos,100.0
+Colesterol,"Ovo, de galinha, gema, cozida, 10 minutos",Ovos e derivados,1272.0
+Colesterol,"Carne, bovina, fígado, grelhado",Carnes e derivados,601.0
+Colesterol,"Ovo, de codorna, inteiro, cru",Ovos e derivados,568.0
+Carboidrato,"Açúcar, cristal",Produtos açucarados,99.6
+Carboidrato,"Açúcar, refinado",Produtos açucarados,99.5
+Carboidrato,"Açúcar, mascavo",Produtos açucarados,94.5
+Fibra,"Café, pó, torrado",Miscelâneas,51.2
+Fibra,"Coentro, folhas desidratadas","Verduras, hortaliças e derivados",37.3
+Fibra,"Feijão, roxo, cru",Leguminosas e derivados,33.8
+Cinzas,"Caldo de galinha, tablete",Carnes e derivados,59.3
+Cinzas,"Caldo de carne, tablete",Carnes e derivados,57.6
+Cinzas,"Bacalhau, salgado, cru",Pescados e frutos do mar,22.5
+Calcio,"Lambari, congelado, frito",Pescados e frutos do mar,1881.0
+Calcio,"Leite, de vaca, desnatado, pó",Leite e derivados,1363.0
+Calcio,"Lambari, congelado, cru",Pescados e frutos do mar,1181.0
+Magnesio,"Coentro, folhas desidratadas","Verduras, hortaliças e derivados",393.0
+Magnesio,"Castanha-do-Brasil, crua",Nozes e sementes,365.0
+Magnesio,"Gergelim, semente",Nozes e sementes,361.0
+Fosforo,"Leite, de vaca, desnatado, pó",Leite e derivados,1673.0
+Fosforo,"Leite, de vaca, integral, pó",Leite e derivados,1242.0
+Fosforo,"Lambari, congelado, frito",Pescados e frutos do mar,1067.0
+Ferro,"Coentro, folhas desidratadas","Verduras, hortaliças e derivados",81.4
+Ferro,"Mingau tradicional, pó",Cereais e derivados,42.0
+Ferro,"Farinha, de arroz, enriquecida",Cereais e derivados,31.4
+Sodio,"Caldo de galinha, tablete",Carnes e derivados,22300.0
+Sodio,"Caldo de carne, tablete",Carnes e derivados,22180.0
+Sodio,"Bacalhau, salgado, cru",Pescados e frutos do mar,13585.0
+Potassio,"Coentro, folhas desidratadas","Verduras, hortaliças e derivados",3223.0
+Potassio,"Soja, farinha",Leguminosas e derivados,1922.0
+Potassio,"Café, pó, torrado",Miscelâneas,1609.0
+Zinco,"Mingau tradicional, pó",Cereais e derivados,15.2
+Zinco,"Fermento, biológico, levedura, tablete",Miscelâneas,11.0
+Zinco,"Cereal matinal, milho, açúcar",Cereais e derivados,8.5
