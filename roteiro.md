@@ -41,7 +41,7 @@ Análise concluída (30/11/2026). Próximo: **produzir os slides** (Parte B).
 - Toda fórmula e todo termo com a página do livro no rodapé do slide (ex.: "Teorema 9.1, p. 150").
 - Todo número com a origem (tabela ou figura do notebook).
 - Interpretações no tom do livro: grupos como "fatias de um contínuo" quando a silhueta indicar estrutura fraca (p. 169).
-- Legenda: ✅ = figura/tabela já existe · 🔜 = sai das etapas 8–13.
+- Legenda: ✅ = figura/tabela já existe.
 
 ### Bloco 1 — Abertura (3 slides)
 | # | Título | Conteúdo | Base |
@@ -100,8 +100,36 @@ Análise concluída (30/11/2026). Próximo: **produzir os slides** (Parte B).
 
 ---
 
-## Questões em aberto sobre a apresentação
-1. Tempo disponível e número máximo de slides.
-2. Formato final (PowerPoint .pptx ou apresentação no navegador).
-3. Nomes dos autores e da disciplina para o slide 1.
-4. Se o professor espera o código no anexo (o notebook já está pronto para isso).
+## Formato definido (30/11/2026, D14)
+- **Tempo:** até 20 minutos (não foi fixado pelo professor; limite do grupo).
+- **Formato:** PowerPoint (.pptx), para projetor.
+- **Código:** não vai como anexo.
+- **Autores e disciplina:** a informar (slide 1 fica com espaço reservado até lá).
+
+## Versão para 20 minutos (v2): 20 slides + 2 de apêndice
+Cerca de 1 minuto por slide. Em relação à lista acima: os slides 10 e 11 viram um só, 13 e 15 viram um só, 16 e 17 viram um só, e 19 e 21 vão para o apêndice (com uma linha cada nas conclusões).
+
+| # | Título | Origem (lista acima) |
+|---|---|---|
+| 1 | Agrupando alimentos pela composição nutricional | 1 |
+| 2 | O problema | 2 |
+| 3 | O que é análise de agrupamentos | 3 |
+| 4 | Os dados | 4 |
+| 5 | Escala: padronizar | 5 |
+| 6 | Quais variáveis entram | 6 |
+| 7 | Distância e somas de quadrados | 7 |
+| 8 | Agrupamento hierárquico e métodos de ligação | 8 |
+| 9 | Método de Ward | 9 |
+| 10 | K-médias e k-medoides | 10 + 11 |
+| 11 | Comparando as 27 combinações | 12 |
+| 12 | Quantos grupos: os critérios do livro | 13 + 15 |
+| 13 | O dendrograma de Ward | 14 |
+| 14 | Quem são os grupos: perfis | 16 + 17 |
+| 15 | O mapa dos grupos | 18 |
+| 16 | Misturas gaussianas | 20 |
+| 17 | O preparo muda o grupo | 22 |
+| 18 | Os grupos coincidem com a TACO? | 23 |
+| 19 | Conclusões | 24 (+ uma linha de 19 e 21) |
+| 20 | Referências | 25 |
+| A1 | Apêndice: os grupos se mantêm? (robustez) | 19 |
+| A2 | Apêndice: um nível a mais, K = 8 | 21 |

@@ -77,7 +77,7 @@ Partição principal: **k-médias com K = 4** sobre as 13 variáveis padronizada
 | 11. K = 8 como nível de detalhe | 11 | concluída |
 | 12. Comparação com o `Grupo` da TACO | 12 | concluída |
 | 13. Conclusões | 13 | concluída |
-| Slides (25 previstos) | `slides/` | a fazer |
+| Slides em PowerPoint (20 + 2 de apêndice, até 20 min) | `slides/` | a fazer |
 
 Roteiro completo da análise e dos slides: [roteiro.md](roteiro.md). Situação do dia: [estado.md](estado.md).
 

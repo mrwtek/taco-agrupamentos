@@ -14,9 +14,9 @@ Etapa 1 (mapeamento) concluída. P01 e P02 decididas (D06: padronizar; D07: 13 v
 - `README.md` e `.gitignore` para versionar o trabalho (30/11/2026); o PDF do livro e o material extraído dele ficam fora do repositório.
 
 ## Próximos passos
-1. Responder às questões em aberto do roteiro (tempo, formato, autores).
-2. Produzir os slides (roteiro, Parte B: 25 slides previstos).
+1. Informar autores e disciplina para a capa.
+2. Produzir os slides em PowerPoint (roteiro, versão v2: 20 slides + 2 de apêndice, até 20 minutos; D14).
 
 ## Observações
 - O `Projeto_Alimentos.xlsx` da raiz fica bloqueado para leitura pelo Python quando está aberto no Excel; os scripts usam a cópia em `dados/`. Se o professor enviar nova versão, recopiar para `dados/`.
-- Biblioteca `python-pptx` não está instalada (só será necessária se os slides forem gerados em .pptx).
+- Os slides serão em .pptx (D14).
