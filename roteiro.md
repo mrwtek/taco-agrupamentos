@@ -106,7 +106,7 @@ Análise concluída (30/11/2026). Próximo: **produzir os slides** (Parte B).
 - **Código:** não vai como anexo.
 - **Autores e disciplina:** a informar (slide 1 fica com espaço reservado até lá).
 
-## Versão para 20 minutos (v2): 20 slides + 2 de apêndice
+## Versão para 20 minutos (v2): 20 slides + 2 de apêndice — produzida em `slides/agrupamento_taco.pptx` (30/11/2026)
 Cerca de 1 minuto por slide. Em relação à lista acima: os slides 10 e 11 viram um só, 13 e 15 viram um só, 16 e 17 viram um só, e 19 e 21 vão para o apêndice (com uma linha cada nas conclusões).
 
 | # | Título | Origem (lista acima) |

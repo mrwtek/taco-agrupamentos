@@ -2,7 +2,7 @@
 
 Trabalho de análise multivariada: agrupar 573 alimentos da Tabela Brasileira de Composição de Alimentos (TACO) pela composição nutricional e verificar se os grupos encontrados coincidem com a classificação da própria tabela.
 
-> **Status (30/11/2026): análise concluída** (13 etapas; decisões D06–D13; ver [Andamento](#andamento)). Os slides ainda não foram produzidos.
+> **Status (30/11/2026): análise concluída** (13 etapas; decisões D06–D13; ver [Andamento](#andamento)). Slides prontos em `slides/agrupamento_taco.pptx` (falta preencher autores e disciplina na capa).
 
 ## A pergunta
 
@@ -77,7 +77,7 @@ Partição principal: **k-médias com K = 4** sobre as 13 variáveis padronizada
 | 11. K = 8 como nível de detalhe | 11 | concluída |
 | 12. Comparação com o `Grupo` da TACO | 12 | concluída |
 | 13. Conclusões | 13 | concluída |
-| Slides em PowerPoint (20 + 2 de apêndice, até 20 min) | `slides/` | a fazer |
+| Slides em PowerPoint (20 + 2 de apêndice, até 20 min) | `slides/` | prontos; capa com autores e disciplina a preencher |
 
 Roteiro completo da análise e dos slides: [roteiro.md](roteiro.md). Situação do dia: [estado.md](estado.md).
 
@@ -95,7 +95,8 @@ estado.md                       onde estamos e próximos passos
 mapeamento_dados.md             diagnóstico do banco de dados
 glossario.md                    termos e fórmulas do Cap. 9, com página
 scripts/                        versão anterior em .py das etapas 1–4 (substituída pelo notebook)
-slides/                         apresentação final (em construção)
+slides/agrupamento_taco.pptx    apresentação final (PowerPoint, 22 slides com anotações do apresentador)
+slides/gerar_slides.js          gera o .pptx a partir de saidas/ (Node.js + pptxgenjs)
 CLAUDE.md                       instruções de trabalho para o assistente de IA usado no projeto
 requirements.txt                bibliotecas Python
 ```
@@ -115,6 +116,16 @@ python -m nbconvert --to notebook --execute --inplace analise_agrupamentos.ipynb
 ```
 
 O segundo comando executa o notebook de cima a baixo (cerca de 1 minuto e meio) e regrava as tabelas e figuras em `saidas/`. As sementes aleatórias são fixas, então os resultados se repetem. Para ler e rodar célula a célula, abra o notebook no VS Code ou no Jupyter.
+
+Para gerar os slides de novo (depois de rodar o notebook), na pasta `slides/`:
+
+```powershell
+npm install
+```
+
+```powershell
+node gerar_slides.js
+```
 
 Se o Excel estiver com `Projeto_Alimentos.xlsx` aberto, o Python pode não conseguir ler o arquivo da raiz; por isso o notebook lê a cópia em `dados/`.
 

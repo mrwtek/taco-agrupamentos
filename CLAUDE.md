@@ -35,7 +35,8 @@ referencias/cap09_agrupamentos.txt   texto extraído do Cap. 9 (p. 148–177)
 referencias/cap09_paginas/pagNNN.png páginas do Cap. 9 em imagem (fórmulas e figuras)
 scripts/                        versão anterior em .py das etapas 1–4, substituída pelo notebook (não editar)
 saidas/tabelas/, saidas/figuras/     resultados gravados pelo notebook (prefixo da etapa: 01_, 02_...)
-slides/                         produto final
+slides/agrupamento_taco.pptx    produto final (PowerPoint, D14)
+slides/gerar_slides.js          gerador do .pptx (pptxgenjs); lê saidas/tabelas e saidas/figuras; editar aqui, não no .pptx
 ```
 
 ## Convenções técnicas
