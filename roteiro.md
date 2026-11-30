@@ -18,7 +18,7 @@
 | 5 | Número de grupos (D10) | 9.1, 9.5, 9.9.5 | seção 5 | K = 4 principal (R² 43,9%, silhueta 0,36, estabilidade 0,98); K = 8 como detalhe |
 | 6 | Forma de preparo (D11) | p. 164 | seção 6 | 22 de 93 alimentos-base mudam de grupo conforme o preparo |
 | 7 | Mapa nos 2 primeiros componentes principais | p. 164; 4.6 (p. 39); Ex. 4.6 (p. 46–47) | seção 7 | CP1 + CP2 = 49,1%; grupos encostados, sem nuvens isoladas |
-| 8 | Misturas gaussianas (P07, proposta) | 9.4 (p. 160–163) | seção 8 | BIC sem mínimo até K = 10; componentes degeneradas pelos zeros; ARI 0,38–0,59 com o k-médias; proposta: não usar na partição final |
+| 8 | Misturas gaussianas (D12) | 9.4 (p. 160–163); p. 164 | seções 8 e 8.4 | BIC sem mínimo até K = 10; correlações fortes dentro dos grupos, mas assimetria e zeros violam o pressuposto normal; ARI 0,38–0,59 com o k-médias; usada só como conferência |
 
 ### A.2 Etapas que faltam (nesta ordem)
 | # | Etapa | O que fazer | Livro | Saídas previstas |
@@ -27,7 +27,7 @@
 | 10 | **Conferência de robustez** | K-medoides com Manhattan em K = 4: ARI e tabela cruzada com o k-médias; quantos alimentos mudam de grupo do Ward para o k-médias e qual a queda da SQI (como no Ex. 9.6) | 9.3, 9.5, 9.9.2 | `10_robustez.csv` |
 | 11 | **K = 8 como nível de detalhe** | Perfis resumidos dos 8 grupos; o que os 4 grupos novos acrescentam (óleos, ricos em cálcio, extremos) | Ex. 9.7 (p. 171–172) | `11_perfis_k8.csv` |
 | 12 | **Comparação com o `Grupo` da TACO** | Tabela cruzada TACO (15) × grupos (K = 4 e K = 8); ARI; leitura grupo a grupo, com a forma de preparo como explicação | 9.5 (p. 164); Tab. 9.6 (p. 171) | `12_taco_x_k4.csv`, `12_taco_x_k8.csv`, `12_taco_x_k4.png` |
-| 13 | **Síntese e conclusões** | Resposta à pergunta do professor; limitações (estrutura fraca, plano com 49%, zeros codificados, extremos) | 9.5, Ex. 9.6 | seção final do notebook |
+| 13 | **Síntese e conclusões** | Resposta à pergunta do professor; limitações (estrutura fraca, plano com 49%, extremos e zeros codificados como informação binária disfarçada — Seções 9.6 e 9.9.3) | 9.5, Ex. 9.6 | seção final do notebook |
 
 Depois da etapa 13: **produzir os slides** (Parte B).
 
@@ -81,7 +81,7 @@ Depois da etapa 13: **produzir os slides** (Parte B).
 | 17 | O que diferencia os grupos | Médias padronizadas por grupo | p. 164, Fig. 9.9 · 🔜 etapa 9 |
 | 18 | O mapa dos grupos | Círculo de correlações + alimentos no plano CP1 × CP2 num gráfico único (cor + formato + legenda por grupo); sem nuvens isoladas, plano com 49% | p. 164, Fig. 9.10 · ✅ `07_circulo_correlacoes.png`, `07_mapa_grupos_cp.png` |
 | 19 | Os grupos se mantêm? | Ward × k-médias × k-medoides (ARI); estabilidade 0,98 | p. 164, 176 · ✅ parcial (`04_ari_entre_metodos_K4.csv`) · 🔜 etapa 10 |
-| 20 | Misturas gaussianas | Modelo (Eq. 9.2), responsabilidade (Eq. 9.3), estruturas (Tab. 9.1); BIC sem mínimo; zeros codificados degeneram componentes; por que foi descartada | p. 160–163 · ✅ `08_bic.png`, `08_bic.csv`, `08_gmm_k4_vs_kmedias.csv` |
+| 20 | Misturas gaussianas | Modelo (Eq. 9.2), responsabilidade (Eq. 9.3), estruturas (Tab. 9.1); BIC sem mínimo; a favor: correlações dentro dos grupos (p. 164); contra: assimetria e zeros degeneram as componentes (p. 161); papel de conferência, como no Ex. 9.6 | p. 160–164 · ✅ `08_bic.png`, `08_bic.csv`, `08_gmm_k4_vs_kmedias.csv`, `08_diagnostico_grupos.csv`, `08_correlacoes_dentro_grupos.csv` |
 | 21 | Um nível a mais: K = 8 | Óleos e gorduras; ricos em cálcio; extremos (coentro, muito salgados) | Ex. 9.7 · 🔜 etapa 11 |
 
 ### Bloco 6 — A pergunta do professor (3 slides)

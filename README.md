@@ -2,7 +2,7 @@
 
 Trabalho de análise multivariada: agrupar 573 alimentos da Tabela Brasileira de Composição de Alimentos (TACO) pela composição nutricional e verificar se os grupos encontrados coincidem com a classificação da própria tabela.
 
-> **Status (30/11/2026): em andamento.** A análise está feita até a etapa 8 de 13 (ver [Andamento](#andamento)). Os slides ainda não foram produzidos.
+> **Status (30/11/2026): em andamento.** A análise está feita até a etapa 8 de 13 (decisões D06–D12) (ver [Andamento](#andamento)). Os slides ainda não foram produzidos.
 
 ## A pergunta
 
@@ -40,7 +40,7 @@ Cada decisão, com a justificativa e a página do livro, está em [decisoes.md](
 | D09 | Distância euclidiana; Ward para ler o dendrograma; k-médias partindo dos centroides de Ward; k-medoides (Manhattan) como conferência | Comparação de 27 combinações distância × método: as ligações simples, média e centroide deixam ≥ 95% dos alimentos num só grupo; Mahalanobis encolhe a separação | p. 152–165, 174; Ex. 9.6 |
 | D10 | K = 4 como partição principal; K = 8 como nível de detalhe | Saltos do Ward, cotovelo do R², máximo local do Calinski-Harabasz e estabilidade por reamostragem (ARI 0,98) | p. 163–164, 176 |
 | D11 | Manter todas as formas de preparo; usá-las só para descrever os grupos | 22 de 93 alimentos mudam de grupo conforme o preparo (cru × cozido × frito) | p. 164 |
-| P07 (proposta) | Não usar a mistura gaussiana na partição final | BIC sem mínimo até K = 10; componentes degeneradas pelos zeros codificados | p. 161, 163 |
+| D12 | A mistura gaussiana não substitui o k-médias; serve de conferência, como no Ex. 9.6 | BIC sem mínimo até K = 10; há correlações dentro dos grupos, mas assimetria e zeros codificados violam o pressuposto normal | p. 160–164 |
 
 ## Resultados até agora
 
@@ -68,7 +68,7 @@ Partição principal: **k-médias com K = 4** sobre as 13 variáveis padronizada
 | 5. Número de grupos | 5 | concluída |
 | 6. Forma de preparo | 6 | concluída |
 | 7. Mapa nos dois primeiros componentes principais | 7 | concluída |
-| 8. Misturas gaussianas | 8 | concluída; proposta P07 aguardando aprovação |
+| 8. Misturas gaussianas | 8 | concluída (D12) |
 | 9. Tabela de perfis (médias e medianas) e nomes definitivos | — | a fazer |
 | 10. Conferência de robustez (k-medoides) | — | a fazer |
 | 11. K = 8 como nível de detalhe | — | a fazer |

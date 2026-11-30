@@ -18,6 +18,7 @@ Status: **Decidida** · **Pendente** (a discutir) · **Revista** (substituída; 
 | D09 | 26/11/2026 | **Distância e métodos (P04):** euclidiana sobre as 13 padronizadas; Ward para ler o dendrograma e escolher K; k-médias partindo dos centroides de Ward; k-medoides com Manhattan como conferência de robustez (ARI); mistura gaussiana a testar (Seção 9.4). As demais combinações entram nos slides para justificar o descarte. | Comparação de 27 combinações (notebook, seção 4). Livro p. 156, 159, 163–165; Exemplo 9.6 (p. 166–168). |
 | D10 | 26/11/2026 | **Número de grupos (P05):** K = 4 como partição principal (Ward → k-médias); K = 8 apresentado à parte como nível de detalhe. | Saltos do Ward, cotovelo do R², máximo local do CH e estabilidade 0,98 apontam K = 4 e K = 8; K = 4 tem leitura direta e nenhum grupo minúsculo. Livro p. 163–164, 176; Exemplos 9.6 e 9.7. |
 | D11 | 26/11/2026 | **Forma de preparo (P06):** manter todas as formas; a forma de preparo (lida do nome) é variável de fora do agrupamento, usada só na descrição dos grupos e na comparação com a TACO. | 22 de 93 alimentos-base mudam de grupo conforme o preparo; o livro não trata do caso e indica usar variáveis de fora para descrever (p. 164). |
+| D12 | 30/11/2026 | **Misturas gaussianas (P07):** não substituem o k-médias na partição final; usadas como conferência, como no Ex. 9.6. Na conclusão, registrar a limitação dos zeros codificados (Seções 9.6 e 9.9.3). | BIC sem mínimo até K = 10 (p. 163); há correlações fortes dentro dos grupos (argumento a favor, p. 164), mas o pressuposto normal falha: assimetria mediana 1,0–3,0 e toda classe com uma variável com mais de 50% de zeros, o que degenera as componentes (p. 160–161). Notebook, seções 8 e 8.4. |
 
 ## Pendentes (levantadas no mapeamento — ver [mapeamento_dados.md](mapeamento_dados.md))
 
@@ -29,7 +30,7 @@ Status: **Decidida** · **Pendente** (a discutir) · **Revista** (substituída; 
 | ~~P04~~ | **→ D09.** **Métodos a aplicar e comparar.** | Seções 9.2 (hierárquico: ligações e Ward), 9.3 (k-médias, Ward como partida), 9.4 (misturas gaussianas + BIC); Exemplos 9.6 e 9.7. | Definir no roteiro. |
 | ~~P05~~ | **→ D10.** **Critérios para escolher K.** | p. 163–164: saltos do dendrograma, curva de SQI/R² × K, silhueta média, Calinski-Harabasz, BIC (misturas), interpretabilidade. | Definir no roteiro. |
 | ~~P06~~ | **→ D11.** **Forma de preparo** (cru × cozido × frito) do mesmo alimento. | Não tratado no livro. | Apenas comentar na interpretação · outra abordagem (exigiria justificativa fora do livro). |
-| P07 | **Misturas gaussianas substituem o k-médias?** (etapa 8) | Seção 9.4: BIC (p. 162–163); degenerescência (p. 161); BIC engana com populações assimétricas (p. 163); Ex. 9.7. | Proposta na discussão abaixo: não substituir; mostrar nos slides como técnica testada e descartada. |
+| ~~P07~~ | **→ D12.** **Misturas gaussianas substituem o k-médias?** (etapa 8) | Seção 9.4: BIC (p. 162–163); degenerescência (p. 161); BIC engana com populações assimétricas (p. 163); Ex. 9.7. | Proposta na discussão abaixo: não substituir; mostrar nos slides como técnica testada e descartada. |
 
 ## Discussão de P01 e P02 (26/11/2026) — aprovada (D06, D07)
 
@@ -140,7 +141,7 @@ Evidências: notebook, seção 6 → `saidas/tabelas/06_*.csv`. A forma de prepa
 
 **Proposta:** manter todas as formas, porque cada uma é um alimento distinto da TACO e retirar alguma mudaria os dados sem apoio no livro. Usar a forma de preparo como variável de fora do agrupamento na descrição dos grupos e na resposta ao professor: a TACO classifica pela origem do alimento; os grupos encontrados refletem a composição por 100 g e, portanto, também o preparo.
 
-## Discussão de P07 (26/11/2026) — misturas gaussianas, aguardando confirmação
+## Discussão de P07 (26/11/2026 e 30/11/2026) — misturas gaussianas, aprovada (D12)
 
 Evidências: notebook, seção 8 → `saidas/tabelas/08_*.csv`, `saidas/figuras/08_bic.png`.
 
@@ -151,3 +152,9 @@ Evidências: notebook, seção 8 → `saidas/tabelas/08_*.csv`, `saidas/figuras/
 - **K = 4 contra o k-médias:** ARI entre 0,38 e 0,59, conforme a estrutura (a esférica é a mais próxima). Mais de 540 alimentos têm máx τ > 0,95: uma "certeza" que vem das componentes degeneradas.
 
 **Proposta:** a mistura gaussiana **não** substitui o k-médias (D10 continua valendo). Ela entra nos slides como técnica do livro aplicada, com o BIC e a explicação do descarte. Contraste com o Ex. 9.7: nos pinguins, as medidas são contínuas e os grupos são nuvens alongadas, e a mistura ganha; aqui, não.
+
+**Complemento (30/11/2026), notebook seção 8.4** → `saidas/tabelas/08_diagnostico_grupos.csv`, `08_correlacoes_dentro_grupos.csv`:
+- **A favor (p. 164):** há correlações fortes dentro dos grupos, várias ausentes na amostra toda: Lipídios × Carboidrato = −0,84 nos secos ricos em carboidrato (−0,13 na amostra); Umidade × Lipídios = −0,81 nos ricos em proteína (−0,50 na amostra).
+- **Contra (p. 160–161):** a assimetria mediana dentro dos grupos fica entre 1,0 e 3,0 (máximo 8,5 no Sódio). Todo grupo tem uma variável com mais de 50% de zeros: Colesterol em 91%, 85% e 73% dos alimentos de três grupos; Fibra em 94% e Carboidrato em 79% dos ricos em proteína. A degenerescência é estrutural.
+- **Causa de fundo:** o zero de "não se aplica" funciona como informação binária disfarçada (Seção 9.6, p. 165–166); os dados se comportam como dados mistos (Seção 9.9.3, p. 175). É uma limitação a registrar na conclusão.
+- **Repositório do grupo:** o mínimo do BIC em K = 5, lá, vem depois de log(1 + x), que reduz a assimetria. Isso é coerente com a p. 163, mas a transformação não está no Cap. 9.

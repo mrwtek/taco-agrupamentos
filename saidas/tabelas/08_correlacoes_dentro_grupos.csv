@@ -1,0 +1,22 @@
+﻿grupo,par,r no grupo,r na amostra toda
+Secos ricos em fibra e minerais,Umidade × Lipidios,-0.73,-0.5
+Secos ricos em fibra e minerais,Umidade × Carboidrato,0.71,-0.71
+Secos ricos em fibra e minerais,Lipidios × Carboidrato,-0.93,-0.13
+Secos ricos em fibra e minerais,Colesterol × Fosforo,0.65,0.36
+Secos ricos em fibra e minerais,Colesterol × Sodio,0.66,0.01
+Secos ricos em fibra e minerais,Fibra × Fosforo,-0.65,0.14
+Secos ricos em fibra e minerais,Calcio × Fosforo,0.8,0.67
+Secos ricos em fibra e minerais,Calcio × Sodio,0.69,0.03
+Secos ricos em fibra e minerais,Fosforo × Sodio,0.8,0.02
+Secos ricos em fibra e minerais,Ferro × Potassio,0.8,0.53
+Ricos em proteína,Umidade × Lipidios,-0.81,-0.5
+Ricos em proteína,Carboidrato × Fibra,0.62,0.34
+Ricos em proteína,Calcio × Fosforo,0.74,0.67
+Aquosos,Umidade × Carboidrato,-0.79,-0.71
+Aquosos,Proteina × Colesterol,0.65,0.46
+Aquosos,Proteina × Fosforo,0.78,0.66
+Aquosos,Colesterol × Fosforo,0.7,0.36
+Secos ricos em carboidrato,Lipidios × Carboidrato,-0.84,-0.13
+Secos ricos em carboidrato,Calcio × Fosforo,0.61,0.67
+Secos ricos em carboidrato,Magnesio × Potassio,0.64,0.73
+Secos ricos em carboidrato,Ferro × Zinco,0.77,0.4
