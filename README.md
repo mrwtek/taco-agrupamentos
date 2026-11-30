@@ -2,7 +2,7 @@
 
 Trabalho de análise multivariada: agrupar 573 alimentos da Tabela Brasileira de Composição de Alimentos (TACO) pela composição nutricional e verificar se os grupos encontrados coincidem com a classificação da própria tabela.
 
-> **Status (30/11/2026): em andamento.** A análise está feita até a etapa 11 de 13 (decisões D06–D13) (ver [Andamento](#andamento)). Os slides ainda não foram produzidos.
+> **Status (30/11/2026): em andamento.** A análise está feita até a etapa 12 de 13 (decisões D06–D13) (ver [Andamento](#andamento)). Os slides ainda não foram produzidos.
 
 ## A pergunta
 
@@ -58,7 +58,7 @@ Partição principal: **k-médias com K = 4** sobre as 13 variáveis padronizada
 - A partição se mantém quando o método muda: 89,7% dos alimentos ficam no mesmo grupo no Ward, no k-médias e no k-medoides (Manhattan). As discordâncias se concentram em duas fronteiras: alimentos com muita água e muita proteína (peixes crus, preparações mistas) e os óleos e gorduras ([figura](saidas/figuras/10_fronteira.png)).
 - Com K = 8, os 4 grupos continuam quase inteiros e aparecem dois grupos com sentido nutricional (ricos em gordura: óleos, manteigas, margarinas e toucinho; ricos em cálcio: queijos e peixes pequenos com espinha) e dois grupos de extremos (caldos em tablete e bacalhau; coentro desidratado) ([figura](saidas/figuras/11_perfis_k8.png)).
 - A forma de preparo muda o grupo do alimento: o feijão cru está entre os secos e o cozido entre os aquosos. A TACO classifica pela origem; os grupos encontrados refletem a composição por 100 g.
-- A comparação formal com o `Grupo` da TACO (tabela cruzada e ARI) é a etapa 12, ainda por fazer.
+- **Resposta à pergunta do professor:** os grupos **não** coincidem com os 15 grupos da TACO (ARI = 0,30 com K = 4; 0,28 mesmo forçando 15 grupos), mas coincidem com as grandes famílias: origem animal; aquosos (frutas, verduras, bebidas, cozidos); secos e energéticos (cereais, açúcares, gorduras); grãos e sementes secos. A TACO classifica pela origem, e o agrupamento pela composição por 100 g, que muda com o preparo ([figura](saidas/figuras/12_taco_x_k4.png)).
 
 ## Andamento
 
@@ -75,7 +75,7 @@ Partição principal: **k-médias com K = 4** sobre as 13 variáveis padronizada
 | 9. Tabela de perfis (médias e medianas) e nomes curtos | 9 | concluída (D13) |
 | 10. Conferência de robustez (k-medoides) | 10 | concluída |
 | 11. K = 8 como nível de detalhe | 11 | concluída |
-| 12. Comparação com o `Grupo` da TACO | — | a fazer |
+| 12. Comparação com o `Grupo` da TACO | 12 | concluída |
 | 13. Conclusões | — | a fazer |
 | Slides (25 previstos) | `slides/` | a fazer |
 
