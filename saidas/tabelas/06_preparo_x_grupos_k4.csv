@@ -1,7 +1,7 @@
-﻿forma,G1 secos ricos em fibra e minerais,G2 ricos em proteína,G3 aquosos,G4 secos ricos em carboidrato,Total
-cru,13,62,126,22,223
-cozido/refogado,0,27,39,2,68
-assado/grelhado/torrado,3,39,0,5,47
-frito,0,15,0,7,22
-não indicada,7,25,92,89,213
-Total,23,168,257,125,573
+﻿forma,Aquosos e pouco energéticos,Proteicos de origem animal,Secos e energéticos,"Secos, ricos em fibra e minerais",Total
+cru,126,62,22,13,223
+cozido/refogado,39,27,2,0,68
+assado/grelhado/torrado,0,39,5,3,47
+frito,0,15,7,0,22
+não indicada,92,25,89,7,213
+Total,257,168,125,23,573

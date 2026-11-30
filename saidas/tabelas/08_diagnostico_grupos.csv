@@ -1,5 +1,5 @@
 ﻿grupo,n,assimetria mediana,assimetria máxima,variável mais assimétrica,variáveis com mais de 50% de zeros
-Secos ricos em fibra e minerais,23,1.01,4.36,Ferro,Colesterol (91%)
-Ricos em proteína,168,2.51,8.48,Sodio,"Carboidrato (79%), Fibra (94%)"
-Aquosos,257,2.96,8.5,Sodio,Colesterol (85%)
-Secos ricos em carboidrato,125,1.85,7.63,Sodio,Colesterol (73%)
+"Secos, ricos em fibra e minerais",23,1.01,4.36,Ferro,Colesterol (91%)
+Proteicos de origem animal,168,2.51,8.48,Sodio,"Carboidrato (79%), Fibra (94%)"
+Aquosos e pouco energéticos,257,2.96,8.5,Sodio,Colesterol (85%)
+Secos e energéticos,125,1.85,7.63,Sodio,Colesterol (73%)

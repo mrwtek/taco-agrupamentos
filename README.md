@@ -2,7 +2,7 @@
 
 Trabalho de análise multivariada: agrupar 573 alimentos da Tabela Brasileira de Composição de Alimentos (TACO) pela composição nutricional e verificar se os grupos encontrados coincidem com a classificação da própria tabela.
 
-> **Status (30/11/2026): em andamento.** A análise está feita até a etapa 8 de 13 (decisões D06–D12) (ver [Andamento](#andamento)). Os slides ainda não foram produzidos.
+> **Status (30/11/2026): em andamento.** A análise está feita até a etapa 9 de 13 (decisões D06–D13) (ver [Andamento](#andamento)). Os slides ainda não foram produzidos.
 
 ## A pergunta
 
@@ -41,17 +41,18 @@ Cada decisão, com a justificativa e a página do livro, está em [decisoes.md](
 | D10 | K = 4 como partição principal; K = 8 como nível de detalhe | Saltos do Ward, cotovelo do R², máximo local do Calinski-Harabasz e estabilidade por reamostragem (ARI 0,98) | p. 163–164, 176 |
 | D11 | Manter todas as formas de preparo; usá-las só para descrever os grupos | 22 de 93 alimentos mudam de grupo conforme o preparo (cru × cozido × frito) | p. 164 |
 | D12 | A mistura gaussiana não substitui o k-médias; serve de conferência, como no Ex. 9.6 | BIC sem mínimo até K = 10; há correlações dentro dos grupos, mas assimetria e zeros codificados violam o pressuposto normal | p. 160–164 |
+| D13 | Nomes curtos dos 4 grupos, pelo perfil | Cada nome se explica pelas medianas; confirma escala, método e K | p. 164; Tab. 9.3 |
 
 ## Resultados até agora
 
 Partição principal: **k-médias com K = 4** sobre as 13 variáveis padronizadas. R² = 43,9%; silhueta média = 0,36, o que indica estrutura fraca: os grupos são fatias de um contínuo (p. 163, 169).
 
-| Grupo (nome provisório) | Alimentos | Perfil |
+| Grupo | Alimentos | Perfil (medianas por 100 g) |
 |---|---:|---|
-| Aquosos | 257 | muita água e pouco de cada nutriente: frutas, hortaliças, preparações cozidas |
-| Ricos em proteína | 168 | proteína, colesterol, fósforo e zinco altos: carnes, frango, peixes, ovos |
-| Secos ricos em carboidrato | 125 | carboidrato alto e pouca água: farinhas, pães, biscoitos, salgados |
-| Secos ricos em fibra e minerais | 23 | fibra, magnésio, potássio e fósforo muito altos: leguminosas cruas, nozes, sementes, alimentos em pó |
+| Aquosos e pouco energéticos | 257 | umidade de 86,5% e 51 kcal: frutas, hortaliças, bebidas, preparações cozidas |
+| Proteicos de origem animal | 168 | proteína de 21,5 g e colesterol de 84,5 mg, sem carboidrato nem fibra: carnes, pescados, ovos, queijos |
+| Secos e energéticos | 125 | umidade de 12,2%, carboidrato de 62,4 g e 369 kcal: cereais, açúcares, panificados, salgados, óleos e gorduras |
+| Secos, ricos em fibra e minerais | 23 | fibra de 20,2 g, potássio de 1.132 mg, magnésio de 178 mg: leguminosas cruas, nozes, sementes, alimentos em pó |
 
 - No plano dos dois primeiros componentes principais (49,1% da variância), os grupos ocupam regiões diferentes, mas encostam uns nos outros ([figura](saidas/figuras/07_mapa_grupos_cp.png) · [versão interativa](saidas/figuras/07_mapa_grupos_interativo.html)).
 - A forma de preparo muda o grupo do alimento: o feijão cru está entre os secos e o cozido entre os aquosos. A TACO classifica pela origem; os grupos encontrados refletem a composição por 100 g.
@@ -69,7 +70,7 @@ Partição principal: **k-médias com K = 4** sobre as 13 variáveis padronizada
 | 6. Forma de preparo | 6 | concluída |
 | 7. Mapa nos dois primeiros componentes principais | 7 | concluída |
 | 8. Misturas gaussianas | 8 | concluída (D12) |
-| 9. Tabela de perfis (médias e medianas) e nomes definitivos | — | a fazer |
+| 9. Tabela de perfis (médias e medianas) e nomes curtos | 9 | concluída (D13) |
 | 10. Conferência de robustez (k-medoides) | — | a fazer |
 | 11. K = 8 como nível de detalhe | — | a fazer |
 | 12. Comparação com o `Grupo` da TACO | — | a fazer |

@@ -1,50 +1,50 @@
 ﻿base,Alimento,forma,grupo K=4,Umidade,Lipidios
-"Abadejo, filé, congelado","Abadejo, filé, congelado, assado",assado/grelhado/torrado,G2 ricos em proteína,74.3,1.2
-"Abadejo, filé, congelado","Abadejo, filé, congelado, grelhado",assado/grelhado/torrado,G2 ricos em proteína,71.0,1.3
-"Abadejo, filé, congelado","Abadejo, filé, congelado, cozido",cozido/refogado,G2 ricos em proteína,79.7,0.9
-"Abadejo, filé, congelado","Abadejo, filé, congelado, cru",cru,G3 aquosos,86.4,0.4
-"Arroz, integral","Arroz, integral, cozido",cozido/refogado,G3 aquosos,70.1,1.0
-"Arroz, integral","Arroz, integral, cru",cru,G4 secos ricos em carboidrato,12.2,1.9
-"Arroz, tipo 1","Arroz, tipo 1, cozido",cozido/refogado,G3 aquosos,69.1,0.2
-"Arroz, tipo 1","Arroz, tipo 1, cru",cru,G4 secos ricos em carboidrato,13.2,0.3
-"Arroz, tipo 2","Arroz, tipo 2, cozido",cozido/refogado,G3 aquosos,68.7,0.4
-"Arroz, tipo 2","Arroz, tipo 2, cru",cru,G4 secos ricos em carboidrato,13.2,0.3
-"Batata, inglesa","Batata, inglesa, cozida",cozido/refogado,G3 aquosos,86.4,0.0
-"Batata, inglesa","Batata, inglesa, crua",cru,G3 aquosos,82.9,0.0
-"Batata, inglesa","Batata, inglesa, frita",frito,G4 secos ricos em carboidrato,44.1,13.1
-"Camarão, Rio Grande, grande","Camarão, Rio Grande, grande, cozido",cozido/refogado,G2 ricos em proteína,78.7,1.0
-"Camarão, Rio Grande, grande","Camarão, Rio Grande, grande, cru",cru,G3 aquosos,89.1,0.5
-"Cação, posta","Cação, posta, cozida",cozido/refogado,G2 ricos em proteína,75.9,0.7
-"Cação, posta","Cação, posta, crua",cru,G3 aquosos,81.4,0.8
-"Feijão, carioca","Feijão, carioca, cozido",cozido/refogado,G3 aquosos,80.4,0.5
-"Feijão, carioca","Feijão, carioca, cru",cru,G1 secos ricos em fibra e minerais,14.0,1.3
-"Feijão, fradinho","Feijão, fradinho, cozido",cozido/refogado,G3 aquosos,80.0,0.6
-"Feijão, fradinho","Feijão, fradinho, cru",cru,G1 secos ricos em fibra e minerais,12.7,2.4
-"Feijão, jalo","Feijão, jalo, cozido",cozido/refogado,G3 aquosos,75.8,0.5
-"Feijão, jalo","Feijão, jalo, cru",cru,G1 secos ricos em fibra e minerais,13.5,0.9
-"Feijão, preto","Feijão, preto, cozido",cozido/refogado,G3 aquosos,80.2,0.5
-"Feijão, preto","Feijão, preto, cru",cru,G1 secos ricos em fibra e minerais,14.9,1.2
-"Feijão, rajado","Feijão, rajado, cozido",cozido/refogado,G3 aquosos,77.9,0.4
-"Feijão, rajado","Feijão, rajado, cru",cru,G1 secos ricos em fibra e minerais,15.0,1.2
-"Feijão, rosinha","Feijão, rosinha, cozido",cozido/refogado,G3 aquosos,82.6,0.5
-"Feijão, rosinha","Feijão, rosinha, cru",cru,G1 secos ricos em fibra e minerais,12.0,1.3
-"Feijão, roxo","Feijão, roxo, cozido",cozido/refogado,G3 aquosos,80.0,0.5
-"Feijão, roxo","Feijão, roxo, cru",cru,G1 secos ricos em fibra e minerais,12.6,1.2
-"Lasanha, massa fresca","Lasanha, massa fresca, cozida",cozido/refogado,G3 aquosos,59.6,1.2
-"Lasanha, massa fresca","Lasanha, massa fresca, crua",cru,G4 secos ricos em carboidrato,45.0,1.3
-Lentilha,"Lentilha, cozida",cozido/refogado,G3 aquosos,76.3,0.5
-Lentilha,"Lentilha, crua",cru,G1 secos ricos em fibra e minerais,11.5,0.8
-Mandioca,"Mandioca, cozida",cozido/refogado,G3 aquosos,68.7,0.3
-Mandioca,"Mandioca, crua",cru,G3 aquosos,61.8,0.3
-Mandioca,"Mandioca, frita",frito,G4 secos ricos em carboidrato,36.6,11.2
-"Merluza, filé","Merluza, filé, assado",assado/grelhado/torrado,G2 ricos em proteína,70.7,0.9
-"Merluza, filé","Merluza, filé, cru",cru,G3 aquosos,82.1,2.0
-"Merluza, filé","Merluza, filé, frito",frito,G2 ricos em proteína,63.5,8.5
-"Pescada, branca","Pescada, branca, crua",cru,G3 aquosos,79.6,4.6
-"Pescada, branca","Pescada, branca, frita",frito,G2 ricos em proteína,57.0,11.8
-"Pescada, filé","Pescada, filé, cru",cru,G3 aquosos,79.5,4.0
-"Pescada, filé","Pescada, filé, frito",frito,G2 ricos em proteína,66.8,3.6
-Quibe,"Quibe, assado",assado/grelhado/torrado,G2 ricos em proteína,69.0,2.7
-Quibe,"Quibe, cru",cru,G3 aquosos,74.5,1.7
-Toucinho,"Toucinho, cru",cru,G4 secos ricos em carboidrato,27.6,60.3
-Toucinho,"Toucinho, frito",frito,G2 ricos em proteína,6.3,64.3
+"Abadejo, filé, congelado","Abadejo, filé, congelado, assado",assado/grelhado/torrado,Proteicos de origem animal,74.3,1.2
+"Abadejo, filé, congelado","Abadejo, filé, congelado, grelhado",assado/grelhado/torrado,Proteicos de origem animal,71.0,1.3
+"Abadejo, filé, congelado","Abadejo, filé, congelado, cozido",cozido/refogado,Proteicos de origem animal,79.7,0.9
+"Abadejo, filé, congelado","Abadejo, filé, congelado, cru",cru,Aquosos e pouco energéticos,86.4,0.4
+"Arroz, integral","Arroz, integral, cozido",cozido/refogado,Aquosos e pouco energéticos,70.1,1.0
+"Arroz, integral","Arroz, integral, cru",cru,Secos e energéticos,12.2,1.9
+"Arroz, tipo 1","Arroz, tipo 1, cozido",cozido/refogado,Aquosos e pouco energéticos,69.1,0.2
+"Arroz, tipo 1","Arroz, tipo 1, cru",cru,Secos e energéticos,13.2,0.3
+"Arroz, tipo 2","Arroz, tipo 2, cozido",cozido/refogado,Aquosos e pouco energéticos,68.7,0.4
+"Arroz, tipo 2","Arroz, tipo 2, cru",cru,Secos e energéticos,13.2,0.3
+"Batata, inglesa","Batata, inglesa, cozida",cozido/refogado,Aquosos e pouco energéticos,86.4,0.0
+"Batata, inglesa","Batata, inglesa, crua",cru,Aquosos e pouco energéticos,82.9,0.0
+"Batata, inglesa","Batata, inglesa, frita",frito,Secos e energéticos,44.1,13.1
+"Camarão, Rio Grande, grande","Camarão, Rio Grande, grande, cozido",cozido/refogado,Proteicos de origem animal,78.7,1.0
+"Camarão, Rio Grande, grande","Camarão, Rio Grande, grande, cru",cru,Aquosos e pouco energéticos,89.1,0.5
+"Cação, posta","Cação, posta, cozida",cozido/refogado,Proteicos de origem animal,75.9,0.7
+"Cação, posta","Cação, posta, crua",cru,Aquosos e pouco energéticos,81.4,0.8
+"Feijão, carioca","Feijão, carioca, cozido",cozido/refogado,Aquosos e pouco energéticos,80.4,0.5
+"Feijão, carioca","Feijão, carioca, cru",cru,"Secos, ricos em fibra e minerais",14.0,1.3
+"Feijão, fradinho","Feijão, fradinho, cozido",cozido/refogado,Aquosos e pouco energéticos,80.0,0.6
+"Feijão, fradinho","Feijão, fradinho, cru",cru,"Secos, ricos em fibra e minerais",12.7,2.4
+"Feijão, jalo","Feijão, jalo, cozido",cozido/refogado,Aquosos e pouco energéticos,75.8,0.5
+"Feijão, jalo","Feijão, jalo, cru",cru,"Secos, ricos em fibra e minerais",13.5,0.9
+"Feijão, preto","Feijão, preto, cozido",cozido/refogado,Aquosos e pouco energéticos,80.2,0.5
+"Feijão, preto","Feijão, preto, cru",cru,"Secos, ricos em fibra e minerais",14.9,1.2
+"Feijão, rajado","Feijão, rajado, cozido",cozido/refogado,Aquosos e pouco energéticos,77.9,0.4
+"Feijão, rajado","Feijão, rajado, cru",cru,"Secos, ricos em fibra e minerais",15.0,1.2
+"Feijão, rosinha","Feijão, rosinha, cozido",cozido/refogado,Aquosos e pouco energéticos,82.6,0.5
+"Feijão, rosinha","Feijão, rosinha, cru",cru,"Secos, ricos em fibra e minerais",12.0,1.3
+"Feijão, roxo","Feijão, roxo, cozido",cozido/refogado,Aquosos e pouco energéticos,80.0,0.5
+"Feijão, roxo","Feijão, roxo, cru",cru,"Secos, ricos em fibra e minerais",12.6,1.2
+"Lasanha, massa fresca","Lasanha, massa fresca, cozida",cozido/refogado,Aquosos e pouco energéticos,59.6,1.2
+"Lasanha, massa fresca","Lasanha, massa fresca, crua",cru,Secos e energéticos,45.0,1.3
+Lentilha,"Lentilha, cozida",cozido/refogado,Aquosos e pouco energéticos,76.3,0.5
+Lentilha,"Lentilha, crua",cru,"Secos, ricos em fibra e minerais",11.5,0.8
+Mandioca,"Mandioca, cozida",cozido/refogado,Aquosos e pouco energéticos,68.7,0.3
+Mandioca,"Mandioca, crua",cru,Aquosos e pouco energéticos,61.8,0.3
+Mandioca,"Mandioca, frita",frito,Secos e energéticos,36.6,11.2
+"Merluza, filé","Merluza, filé, assado",assado/grelhado/torrado,Proteicos de origem animal,70.7,0.9
+"Merluza, filé","Merluza, filé, cru",cru,Aquosos e pouco energéticos,82.1,2.0
+"Merluza, filé","Merluza, filé, frito",frito,Proteicos de origem animal,63.5,8.5
+"Pescada, branca","Pescada, branca, crua",cru,Aquosos e pouco energéticos,79.6,4.6
+"Pescada, branca","Pescada, branca, frita",frito,Proteicos de origem animal,57.0,11.8
+"Pescada, filé","Pescada, filé, cru",cru,Aquosos e pouco energéticos,79.5,4.0
+"Pescada, filé","Pescada, filé, frito",frito,Proteicos de origem animal,66.8,3.6
+Quibe,"Quibe, assado",assado/grelhado/torrado,Proteicos de origem animal,69.0,2.7
+Quibe,"Quibe, cru",cru,Aquosos e pouco energéticos,74.5,1.7
+Toucinho,"Toucinho, cru",cru,Secos e energéticos,27.6,60.3
+Toucinho,"Toucinho, frito",frito,Proteicos de origem animal,6.3,64.3

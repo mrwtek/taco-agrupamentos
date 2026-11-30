@@ -19,6 +19,7 @@ Status: **Decidida** · **Pendente** (a discutir) · **Revista** (substituída; 
 | D10 | 26/11/2026 | **Número de grupos (P05):** K = 4 como partição principal (Ward → k-médias); K = 8 apresentado à parte como nível de detalhe. | Saltos do Ward, cotovelo do R², máximo local do CH e estabilidade 0,98 apontam K = 4 e K = 8; K = 4 tem leitura direta e nenhum grupo minúsculo. Livro p. 163–164, 176; Exemplos 9.6 e 9.7. |
 | D11 | 26/11/2026 | **Forma de preparo (P06):** manter todas as formas; a forma de preparo (lida do nome) é variável de fora do agrupamento, usada só na descrição dos grupos e na comparação com a TACO. | 22 de 93 alimentos-base mudam de grupo conforme o preparo; o livro não trata do caso e indica usar variáveis de fora para descrever (p. 164). |
 | D12 | 30/11/2026 | **Misturas gaussianas (P07):** não substituem o k-médias na partição final; usadas como conferência, como no Ex. 9.6. Na conclusão, registrar a limitação dos zeros codificados (Seções 9.6 e 9.9.3). | BIC sem mínimo até K = 10 (p. 163); há correlações fortes dentro dos grupos (argumento a favor, p. 164), mas o pressuposto normal falha: assimetria mediana 1,0–3,0 e toda classe com uma variável com mais de 50% de zeros, o que degenera as componentes (p. 160–161). Notebook, seções 8 e 8.4. |
+| D13 | 30/11/2026 | **Nomes curtos (P08):** Aquosos e pouco energéticos (257) · Proteicos de origem animal (168) · Secos e energéticos (125) · Secos, ricos em fibra e minerais (23). | Nomes pelo perfil, como na Tabela 9.3; cada nome se explica pelas medianas (notebook, seção 9). Dar um nome curto a cada grupo confirma escala, método e K (p. 164). |
 
 ## Pendentes (levantadas no mapeamento — ver [mapeamento_dados.md](mapeamento_dados.md))
 
@@ -31,6 +32,7 @@ Status: **Decidida** · **Pendente** (a discutir) · **Revista** (substituída; 
 | ~~P05~~ | **→ D10.** **Critérios para escolher K.** | p. 163–164: saltos do dendrograma, curva de SQI/R² × K, silhueta média, Calinski-Harabasz, BIC (misturas), interpretabilidade. | Definir no roteiro. |
 | ~~P06~~ | **→ D11.** **Forma de preparo** (cru × cozido × frito) do mesmo alimento. | Não tratado no livro. | Apenas comentar na interpretação · outra abordagem (exigiria justificativa fora do livro). |
 | ~~P07~~ | **→ D12.** **Misturas gaussianas substituem o k-médias?** (etapa 8) | Seção 9.4: BIC (p. 162–163); degenerescência (p. 161); BIC engana com populações assimétricas (p. 163); Ex. 9.7. | Proposta na discussão abaixo: não substituir; mostrar nos slides como técnica testada e descartada. |
+| ~~P08~~ | **→ D13.** **Nomes curtos dos 4 grupos** (etapa 9) | p. 164: dar um nome curto a cada grupo; Tabela 9.3 (nomes pelo perfil). | Proposta: Aquosos e pouco energéticos · Proteicos de origem animal · Secos e energéticos · Secos, ricos em fibra e minerais (notebook, seção 9.2). |
 
 ## Discussão de P01 e P02 (26/11/2026) — aprovada (D06, D07)
 
