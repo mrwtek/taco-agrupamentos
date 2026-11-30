@@ -2,7 +2,7 @@
 
 Trabalho de análise multivariada: agrupar 573 alimentos da Tabela Brasileira de Composição de Alimentos (TACO) pela composição nutricional e verificar se os grupos encontrados coincidem com a classificação da própria tabela.
 
-> **Status (30/11/2026): em andamento.** A análise está feita até a etapa 12 de 13 (decisões D06–D13) (ver [Andamento](#andamento)). Os slides ainda não foram produzidos.
+> **Status (30/11/2026): análise concluída** (13 etapas; decisões D06–D13; ver [Andamento](#andamento)). Os slides ainda não foram produzidos.
 
 ## A pergunta
 
@@ -43,7 +43,7 @@ Cada decisão, com a justificativa e a página do livro, está em [decisoes.md](
 | D12 | A mistura gaussiana não substitui o k-médias; serve de conferência, como no Ex. 9.6 | BIC sem mínimo até K = 10; há correlações dentro dos grupos, mas assimetria e zeros codificados violam o pressuposto normal | p. 160–164 |
 | D13 | Nomes curtos dos 4 grupos, pelo perfil | Cada nome se explica pelas medianas; confirma escala, método e K | p. 164; Tab. 9.3 |
 
-## Resultados até agora
+## Resultados
 
 Partição principal: **k-médias com K = 4** sobre as 13 variáveis padronizadas. R² = 43,9%; silhueta média = 0,36, o que indica estrutura fraca: os grupos são fatias de um contínuo (p. 163, 169).
 
@@ -76,7 +76,7 @@ Partição principal: **k-médias com K = 4** sobre as 13 variáveis padronizada
 | 10. Conferência de robustez (k-medoides) | 10 | concluída |
 | 11. K = 8 como nível de detalhe | 11 | concluída |
 | 12. Comparação com o `Grupo` da TACO | 12 | concluída |
-| 13. Conclusões | — | a fazer |
+| 13. Conclusões | 13 | concluída |
 | Slides (25 previstos) | `slides/` | a fazer |
 
 Roteiro completo da análise e dos slides: [roteiro.md](roteiro.md). Situação do dia: [estado.md](estado.md).

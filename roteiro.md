@@ -22,14 +22,14 @@
 | 10 | Conferência de robustez | 9.3, 9.5 (p. 164), 9.9.2 (p. 174–175); Ex. 9.6 | seção 10 | Ward → k-médias: 35 alimentos movidos, SQI 4.291 → 4.174, ARI 0,83; k-medoides (Manhattan): ARI 0,79; 89,7% no mesmo grupo nos três métodos; fronteiras água × proteína e óleos |
 | 11 | K = 8 como nível de detalhe | Ex. 9.7 (p. 171–172) | seção 11 | 4 grupos de K = 4 quase inteiros + ricos em gordura (16), ricos em cálcio (16), muito salgados (3) e coentro isolado; R² 67,0%, silhueta 0,42 |
 | 12 | Comparação com o `Grupo` da TACO | 9.5 (p. 164); Tab. 9.6 (p. 171) | seção 12 | ARI 0,30 (K = 4), 0,34 (K = 8), 0,28 (K = 15); 83,9% no grupo encontrado mais frequente; coincidem as grandes famílias, não os 15 grupos; preparo e origem × composição explicam as divisões |
+| 13 | Conclusões | 9.5; Ex. 9.6 | seção 13 | caminho das decisões, resumo dos 4 grupos (medianas e medoides), resposta, qualidade (R² 43,9%, silhueta 0,36, estabilidade 0,98, robustez 89,7%), limitações e continuações do livro |
 | 8 | Misturas gaussianas (D12) | 9.4 (p. 160–163); p. 164 | seções 8 e 8.4 | BIC sem mínimo até K = 10; correlações fortes dentro dos grupos, mas assimetria e zeros violam o pressuposto normal; ARI 0,38–0,59 com o k-médias; usada só como conferência |
 
 ### A.2 Etapas que faltam (nesta ordem)
 | # | Etapa | O que fazer | Livro | Saídas previstas |
 |---|---|---|---|---|
-| 13 | **Síntese e conclusões** | Resposta à pergunta do professor; limitações (estrutura fraca, plano com 49%, extremos e zeros codificados como informação binária disfarçada — Seções 9.6 e 9.9.3) | 9.5, Ex. 9.6 | seção final do notebook |
 
-Depois da etapa 13: **produzir os slides** (Parte B).
+Análise concluída (30/11/2026). Próximo: **produzir os slides** (Parte B).
 
 ---
 
@@ -89,7 +89,7 @@ Depois da etapa 13: **produzir os slides** (Parte B).
 |---|---|---|---|
 | 22 | O preparo muda o grupo | Mesmo alimento cru × cozido × frito em grupos diferentes (feijão, arroz, peixes, batata) | p. 164 · ✅ `06_mesmo_alimento_grupos_diferentes.csv`, `06_preparo_x_grupos_k4.csv` |
 | 23 | Os grupos coincidem com a TACO? | Tabela cruzada TACO × grupos; ARI; onde coincide e onde não | p. 164, Tab. 9.6 · ✅ `12_taco_x_k4.png`, `12_taco_x_k4.csv`, `12_ari_taco.csv` |
-| 24 | Conclusões | Resposta; a TACO classifica pela origem, os grupos pela composição por 100 g; estrutura fraca (fatias de um contínuo); limitações | 🔜 etapa 13 |
+| 24 | Conclusões | Resposta; a TACO classifica pela origem, os grupos pela composição por 100 g; estrutura fraca (fatias de um contínuo); limitações | ✅ notebook, seção 13; `13_resumo_grupos.csv` |
 
 ### Fechamento (1 slide)
 | # | Título | Conteúdo |

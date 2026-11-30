@@ -1,0 +1,5 @@
+﻿grupo,n,Umidade (%),Proteína (g),Lipídios (g),Carboidrato (g),Fibra (g),Energia (kcal),alimento típico (medoide),grupos da TACO mais frequentes
+Aquosos e pouco energéticos,257,86.5,1.3,0.2,9.4,1.8,51.0,"Figo, cru","Frutas e derivados (87); Verduras, hortaliças e derivados (85); Alimentos preparados (21)"
+Proteicos de origem animal,168,63.6,21.5,9.4,0.0,0.0,206.5,"Porco, pernil, cru",Carnes e derivados (107); Pescados e frutos do mar (40); Leite e derivados (8)
+Secos e energéticos,125,12.2,5.6,8.3,62.4,2.2,369.0,"Farinha, de trigo",Cereais e derivados (53); Produtos açucarados (19); Gorduras e óleos (14)
+"Secos, ricos em fibra e minerais",23,9.7,20.9,10.3,53.0,20.2,362.0,"Feijão, rosinha, cru",Leguminosas e derivados (14); Nozes e sementes (5); Leite e derivados (2)
