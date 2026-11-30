@@ -2,7 +2,7 @@
 
 Trabalho de análise multivariada: agrupar 573 alimentos da Tabela Brasileira de Composição de Alimentos (TACO) pela composição nutricional e verificar se os grupos encontrados coincidem com a classificação da própria tabela.
 
-> **Status (30/11/2026): em andamento.** A análise está feita até a etapa 10 de 13 (decisões D06–D13) (ver [Andamento](#andamento)). Os slides ainda não foram produzidos.
+> **Status (30/11/2026): em andamento.** A análise está feita até a etapa 11 de 13 (decisões D06–D13) (ver [Andamento](#andamento)). Os slides ainda não foram produzidos.
 
 ## A pergunta
 
@@ -56,6 +56,7 @@ Partição principal: **k-médias com K = 4** sobre as 13 variáveis padronizada
 
 - No plano dos dois primeiros componentes principais (49,1% da variância), os grupos ocupam regiões diferentes, mas encostam uns nos outros ([figura](saidas/figuras/07_mapa_grupos_cp.png) · [versão interativa](saidas/figuras/07_mapa_grupos_interativo.html)).
 - A partição se mantém quando o método muda: 89,7% dos alimentos ficam no mesmo grupo no Ward, no k-médias e no k-medoides (Manhattan). As discordâncias se concentram em duas fronteiras: alimentos com muita água e muita proteína (peixes crus, preparações mistas) e os óleos e gorduras ([figura](saidas/figuras/10_fronteira.png)).
+- Com K = 8, os 4 grupos continuam quase inteiros e aparecem dois grupos com sentido nutricional (ricos em gordura: óleos, manteigas, margarinas e toucinho; ricos em cálcio: queijos e peixes pequenos com espinha) e dois grupos de extremos (caldos em tablete e bacalhau; coentro desidratado) ([figura](saidas/figuras/11_perfis_k8.png)).
 - A forma de preparo muda o grupo do alimento: o feijão cru está entre os secos e o cozido entre os aquosos. A TACO classifica pela origem; os grupos encontrados refletem a composição por 100 g.
 - A comparação formal com o `Grupo` da TACO (tabela cruzada e ARI) é a etapa 12, ainda por fazer.
 
@@ -73,7 +74,7 @@ Partição principal: **k-médias com K = 4** sobre as 13 variáveis padronizada
 | 8. Misturas gaussianas | 8 | concluída (D12) |
 | 9. Tabela de perfis (médias e medianas) e nomes curtos | 9 | concluída (D13) |
 | 10. Conferência de robustez (k-medoides) | 10 | concluída |
-| 11. K = 8 como nível de detalhe | — | a fazer |
+| 11. K = 8 como nível de detalhe | 11 | concluída |
 | 12. Comparação com o `Grupo` da TACO | — | a fazer |
 | 13. Conclusões | — | a fazer |
 | Slides (25 previstos) | `slides/` | a fazer |
